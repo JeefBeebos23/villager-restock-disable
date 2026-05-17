@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.jeefbeebos23.villager_restock_disable.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "MerchantOfferMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
